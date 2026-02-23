@@ -1,0 +1,10 @@
+<ngx-turnstile 
+		[siteKey]="siteKey"
+		[action]="action"
+		[theme]="theme"
+		[size]="layout"
+		[cData]="cData" 
+		[retry]="retry" 
+		(resolved)="onResolveEvent($event)"
+		(errored)="onErrorEvent($event)" 
+		#element></ngx-turnstile>

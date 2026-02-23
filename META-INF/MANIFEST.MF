@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+Bundle-SymbolicName: svyturnstile
+NPM-PackageName: @servoy/svyturnstile
+NG2-Module: SvyTurnstileModule
+Entry-Point: dist/servoy/svyturnstile
+Bundle-Name: Servoy Turnstile
+Bundle-Version: 2025.3.0
+Package-Type: Web-Component
+
+Name: turnstile/turnstile.spec
+Web-Component: True
+

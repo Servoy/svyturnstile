@@ -1,0 +1,20 @@
+{
+  "name": "@servoy/svyturnstile",
+  "version": "2025.3.0",
+  "peerDependencies": {
+    "@angular/animations": "^19",
+    "@angular/common": "^19",
+    "@angular/core": "^19",
+    "@angular/forms": "^19",
+    "luxon": "*"
+  },
+  "dependencies": {
+    "tslib": "*",
+    "ngx-turnstile": "<1"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Servoy/svyturnstile"
+  }
+}
