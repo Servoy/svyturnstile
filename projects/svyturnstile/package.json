@@ -1,9 +1,11 @@
 {
   "name": "@servoy/svyturnstile",
-  "version": "2026.9.0",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
+  "version": "2026.9.0-pre",
   "dependencies": {
-    "tslib": "*",
-    "ngx-turnstile": "<1"
+    "ngx-turnstile": "^1"
   },
   "license": "MIT",
   "repository": {
